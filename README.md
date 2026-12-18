@@ -283,4 +283,4 @@ These are offline unit tests; they do not make live Gemini API calls. End-to-end
 
 **Mirza Farhaan Baig**  
 GitHub: [farhaanmirza24](https://github.com/farhaanmirza24)  
-Repository: [invest_telangan_rag_project_final](https://github.com/farhaanmirza24/invest_telangana_rag_project_final)
+Repository: [invest_telangana_rag_project_final](https://github.com/farhaanmirza24/invest_telangana_rag_project_final)
