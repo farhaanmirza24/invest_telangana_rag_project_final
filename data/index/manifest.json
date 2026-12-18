@@ -1,0 +1,22 @@
+{
+  "files": {
+    "Invest Telangana Global Summit 2026 Report.pdf": {
+      "sha256": "5b0eb21c993206d26a78e860f93984d6cbeef5a7c8aef223dd7bcd1462aa05a0",
+      "parents": 6,
+      "children": 26
+    }
+  },
+  "total_parents": 6,
+  "total_children": 26,
+  "chunking": {
+    "parent_size": 1800,
+    "parent_overlap": 150,
+    "child_size": 450,
+    "child_overlap": 75
+  },
+  "artifacts_sha256": {
+    "children.faiss": "7c59e2cc747da9f205d014b762d706777ef2c1b2e2a0d7bd5456ea596f11cff9",
+    "children.json": "ec5a6203c795943a1a86e1fd043e4d26e4c620b3106820b009c143ece30c8854",
+    "parents.json": "734f948ac89e5968aa32ccaee479bb24636ce7603535a35147ddde2f0787ddba"
+  }
+}

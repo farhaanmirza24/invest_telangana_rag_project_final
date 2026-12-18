@@ -1,0 +1,13 @@
+[project]
+name = "invest-telangana-hybrid-rag"
+version = "1.1.0"
+description = "Fixed parent-child hybrid RAG assistant for the Invest Telangana Global Summit 2026 report"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
